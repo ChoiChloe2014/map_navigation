@@ -36,10 +36,10 @@
 
 ## 6. Challenges and Solutions
 
-**Challenge:**
+Challenge:
 What was difficult? 
 - 
-**Solution:**
+Solution:
 
 
 ## 7. What I Learned
