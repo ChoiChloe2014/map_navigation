@@ -31,7 +31,12 @@
 - 지도 생성 버튼을 누르면 원하는 장소들 사이 최단루트가 지도에 보임
 
 ## 5. Screenshots
+### Map_find.py:
+<img width="671" height="726" alt="image" src="https://github.com/user-attachments/assets/e6f6be72-dc19-4000-a287-dc7f5a9b475a" />
+<img width="653" height="696" alt="image" src="https://github.com/user-attachments/assets/31ae7eba-c06f-4c94-84fd-f42f2654c7b7" />
 
+### Map_nav.py:
+<img width="800" height="776" alt="map-ezgif com-optimize" src="https://github.com/user-attachments/assets/47906e0a-1053-4f50-a0e9-a0c556612978" />
 
 
 ## 6. Challenges and Solutions
