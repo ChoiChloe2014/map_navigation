@@ -36,8 +36,7 @@
 <img width="653" height="696" alt="image" src="https://github.com/user-attachments/assets/31ae7eba-c06f-4c94-84fd-f42f2654c7b7" />
 
 ### Map_nav.py:
-<img width="800" height="776" alt="map-ezgif com-optimize" src="https://github.com/user-attachments/assets/47906e0a-1053-4f50-a0e9-a0c556612978" />
-
+<img width="800" height="776" alt="map-ezgif com-optimize (1)" src="https://github.com/user-attachments/assets/2d3148ce-da7e-4b6a-8057-b48a73a950da" />
 
 ## 6. Challenges and Solutions
 
